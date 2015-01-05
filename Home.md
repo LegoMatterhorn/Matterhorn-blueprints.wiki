@@ -2,8 +2,8 @@ The plan models Matterhorn in the area the size of 4 base plates. That is, 96x96
 
 The blueprints for the 4 sections are as follow:
 
-* [area1](http://legomatterhorn.github.io/Matterhorn-blueprints/area1.html) ([Kohsuke](https://github.com/kohsuke) & Shiori)
-* [area2](http://legomatterhorn.github.io/Matterhorn-blueprints/area2.html) ([Kohsuke](https://github.com/kohsuke) & Shiori)
+* [area1](http://legomatterhorn.github.io/Matterhorn-blueprints/area1.html) ([Kohsuke](https://github.com/kohsuke) & Rosysk)
+* [area2](http://legomatterhorn.github.io/Matterhorn-blueprints/area2.html) ([Kohsuke](https://github.com/kohsuke) & Rosysk)
 * [area3](http://legomatterhorn.github.io/Matterhorn-blueprints/area3.html) ([Harpreet](https://github.com/harpreetsingh))
 * [area4](http://legomatterhorn.github.io/Matterhorn-blueprints/area4.html) ([Christou](https://github.com/christ66))
 
